@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: website
-          image: zonyyh/nginx-web:7223bf85319a51b1c0966067c813e749a08f846c
+          image: zonyyh/nginx-web:5535ef7cd5a252f4fb0b3019e2cfdc8a7f94d1cf
           imagePullPolicy: Always
           ports:
             - containerPort: 80
